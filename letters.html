@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Letters &amp; Tribute — Berkshire Hathaway Inc.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <div class="advisory-bar">
+    <div class="container advisory-bar__inner">
+      <div class="advisory-bar__left">
+        <span class="badge badge-gold">Official Advisory</span>
+        <span>Fraudulent Claims Notice: Berkshire Hathaway &amp; Warren Buffett do not endorse investment products or political candidates.</span>
+      </div>
+      <a href="governance.html#fraud" class="advisory-bar__link">Read Verification Notice &rarr;</a>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__title">BERKSHIRE HATHAWAY INC.</span>
+        <span class="brand__sub">3555 Farnam Street &middot; Omaha, NE 68131</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="letters.html" class="is-active">Letters &amp; Tribute</a></li>
+          <li><a href="reports.html">Reports &amp; SEC</a></li>
+          <li><a href="companies.html">Operating Companies</a></li>
+          <li><a href="governance.html">Governance</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="btn btn-tertiary btn-sm" data-open-search>Search Archive</button>
+        <a href="index.html#inquiry" class="btn btn-primary btn-sm">Investor Inquiry</a>
+      </div>
+      <button type="button" class="mobile-menu-btn" data-mobile-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <ul class="mobile-drawer__list">
+        <li><a href="index.html">Overview &amp; Tribute <span>&rarr;</span></a></li>
+        <li><a href="letters.html" class="is-active">Letters &amp; Tribute <span>&rarr;</span></a></li>
+        <li><a href="reports.html">Annual &amp; Interim Reports <span>&rarr;</span></a></li>
+        <li><a href="companies.html">Operating Companies &amp; GEICO <span>&rarr;</span></a></li>
+        <li><a href="governance.html">Governance &amp; Stock Info <span>&rarr;</span></a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge badge-gold">Leadership &amp; Shareholder Letters</span>
+        <h1 class="type-h1" style="margin:14px 0 0;">Tributes, CEO Letters &amp; Historic Shareholder Archives</h1>
+        <p class="page-hero__desc">Celebrating the life and enduring principles of Warren E. Buffett alongside CEO Greg Abel’s shareholder communications and Charlie Munger’s Wesco essays.</p>
+      </div>
+    </section>
+
+    <section id="tribute" class="section">
+      <div class="container grid-2">
+        <article class="quote-block">
+          <span class="type-label" style="color:var(--color-brand-accent);">In Memoriam &middot; 1930&ndash;2026</span>
+          <blockquote>“Someone’s sitting in the shade today because someone planted a tree a long time ago.”</blockquote>
+          <p style="color:#CBD2DC;margin:0 0 20px;">Official announcement of the passing of Warren E. Buffett and tribute from Chief Executive Officer Greg Abel.</p>
+          <button type="button" class="btn btn-secondary" data-open-doc="tribute-buffett">Read Full Tribute Statement &rarr;</button>
+        </article>
+
+        <article id="buffett-message" class="card" style="justify-content:center;">
+          <div class="card-meta">
+            <span class="badge badge-burgundy">Archived Message</span>
+            <span class="type-mono" style="color:var(--color-text-secondary);">SEP 2026</span>
+          </div>
+          <h2 class="type-h2" style="margin:0;color:var(--color-brand-primary);">Archived: A Message from Warren Buffett</h2>
+          <p style="margin:0;color:var(--color-text-secondary);">Warren Buffett’s personal message to Berkshire Hathaway shareholders upon transitioning to Chairman Emeritus, reaffirming confidence in Greg Abel and Berkshire’s decentralized culture.</p>
+          <button type="button" class="btn btn-tertiary" style="align-self:flex-start;" data-open-doc="archived-message-buffett">Read Archived Message &rarr;</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--subtle">
+      <div class="container">
+        <div class="toolbar">
+          <div class="filter-pills" data-filter-group=".letter-item">
+            <button type="button" class="btn btn-primary btn-sm" data-filter="all">All Letters</button>
+            <button type="button" class="btn btn-tertiary btn-sm" data-filter="abel">Greg Abel</button>
+            <button type="button" class="btn btn-tertiary btn-sm" data-filter="buffett">Warren Buffett</button>
+            <button type="button" class="btn btn-tertiary btn-sm" data-filter="munger">Charlie Munger &amp; 50th</button>
+          </div>
+          <input class="form-control" style="max-width:280px;" type="search" placeholder="Search letters by year or author..." data-filter-search=".letter-item" />
+        </div>
+
+        <div class="grid-2">
+          <article id="abel-2026" class="card card-interactive letter-item" data-category="abel">
+            <div class="card-meta">
+              <span class="badge badge-primary">CEO Letter</span>
+              <span class="type-mono" style="color:var(--color-text-secondary);">UPDATED FEB 28, 2026</span>
+            </div>
+            <h3 class="type-h3" style="margin:0;">Greg Abel’s Letters to Berkshire Shareholders</h3>
+            <p style="margin:0;color:var(--color-text-secondary);">Reviews 2025 full-year performance, disciplined capital allocation across insurance, BNSF, and BHE, and Berkshire’s enduring owner-first principles.</p>
+            <a href="#" class="card-link" data-open-doc="abel-letter-2026">Read 2026 Letter Summary &rarr;</a>
+          </article>
+
+          <article id="buffett-archive" class="card card-interactive letter-item" data-category="buffett">
+            <div class="card-meta">
+              <span class="badge badge-burgundy">1977&ndash;2025 Archive</span>
+              <span class="type-mono" style="color:var(--color-text-secondary);">UPDATED FEB 22, 2025</span>
+            </div>
+            <h3 class="type-h3" style="margin:0;">Warren Buffett’s Letters to Berkshire Shareholders</h3>
+            <p style="margin:0;color:var(--color-text-secondary);">Nearly five decades of annual letters covering intrinsic value, insurance float, capital discipline, and corporate stewardship.</p>
+            <a href="#" class="card-link" data-open-doc="buffett-letters-archive">Open 1977&ndash;2025 Index &rarr;</a>
+          </article>
+
+          <article id="anniversary" class="card card-interactive letter-item" data-category="buffett munger">
+            <div class="card-meta">
+              <span class="badge badge-gold">Special Edition</span>
+              <span class="type-mono" style="color:var(--color-text-secondary);">50TH ANNIVERSARY</span>
+            </div>
+            <h3 class="type-h3" style="margin:0;">Berkshire’s 50th Anniversary Letters: Past, Present &amp; Future</h3>
+            <p style="margin:0;color:var(--color-text-secondary);">Dual essays by Warren Buffett and Charlie Munger examining fifty years of Berkshire Hathaway’s evolution and long-term outlook.</p>
+            <a href="#" class="card-link" data-open-doc="anniversary-letters">Read Anniversary Essays &rarr;</a>
+          </article>
+
+          <article id="wesco" class="card card-interactive letter-item" data-category="munger">
+            <div class="card-meta">
+              <span class="badge badge-neutral">Wesco Archive</span>
+              <span class="type-mono" style="color:var(--color-text-secondary);">1983&ndash;2009</span>
+            </div>
+            <h3 class="type-h3" style="margin:0;">Charlie Munger’s Letters to Wesco Shareholders</h3>
+            <p style="margin:0;color:var(--color-text-secondary);">Complete archive of Charles T. Munger’s candid shareholder letters as Chairman of Wesco Financial Corporation.</p>
+            <a href="#" class="card-link" data-open-doc="wesco-letters">Explore Wesco Letters &rarr;</a>
+          </article>
+        </div>
+        <p data-empty-for=".letter-item" style="display:none;margin-top:20px;color:var(--color-text-secondary);">No matching shareholder letters found.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="padding-top:0;">
+        <span>Copyright &copy; 1977&ndash;2026 Berkshire Hathaway Inc. &middot; 3555 Farnam Street, Omaha, NE 68131</span>
+        <a href="index.html" style="color:#CBD2DC;">&larr; Return to Overview</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Modals -->
+  <div id="doc-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="doc-modal-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <div style="display:flex;gap:10px;align-items:center;margin-bottom:8px;">
+            <span class="badge badge-burgundy" data-doc-badge>DOCUMENT</span>
+            <span class="type-mono" style="color:var(--color-text-secondary);" data-doc-date>2026</span>
+          </div>
+          <h2 id="doc-modal-title" class="type-h3" style="margin:0;color:var(--color-brand-primary);" data-doc-title>Title</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" data-doc-body></div>
+      <div style="padding:16px 26px;border-top:1px solid var(--color-border-default);display:flex;justify-content:flex-end;gap:10px;background:var(--color-bg-canvas);">
+        <button type="button" class="btn btn-primary btn-sm" data-close-modal>Close</button>
+      </div>
+    </div>
+  </div>
+  <div id="search-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Search">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div style="flex:1;"><h2 class="type-h3" style="margin:0;">Search Filings, Letters &amp; Subsidiaries</h2></div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <input id="global-search-input" class="form-control" type="search" placeholder="Search..." />
+        <div id="global-search-results" class="snapshot-list"></div>
+      </div>
+    </div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

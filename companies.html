@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Operating Companies — Berkshire Hathaway Inc.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <div class="advisory-bar">
+    <div class="container advisory-bar__inner">
+      <div class="advisory-bar__left">
+        <span class="badge badge-gold">Official Advisory</span>
+        <span>Fraudulent Claims Notice: Berkshire Hathaway &amp; Warren Buffett do not endorse investment products or political candidates.</span>
+      </div>
+      <a href="governance.html#fraud" class="advisory-bar__link">Read Verification Notice &rarr;</a>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__title">BERKSHIRE HATHAWAY INC.</span>
+        <span class="brand__sub">3555 Farnam Street &middot; Omaha, NE 68131</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="letters.html">Letters &amp; Tribute</a></li>
+          <li><a href="reports.html">Reports &amp; SEC</a></li>
+          <li><a href="companies.html" class="is-active">Operating Companies</a></li>
+          <li><a href="governance.html">Governance</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="btn btn-tertiary btn-sm" data-open-search>Search Archive</button>
+        <a href="index.html#inquiry" class="btn btn-primary btn-sm">Investor Inquiry</a>
+      </div>
+      <button type="button" class="mobile-menu-btn" data-mobile-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <ul class="mobile-drawer__list">
+        <li><a href="index.html">Overview &amp; Tribute <span>&rarr;</span></a></li>
+        <li><a href="letters.html">Letters &amp; Tribute <span>&rarr;</span></a></li>
+        <li><a href="reports.html">Annual &amp; Interim Reports <span>&rarr;</span></a></li>
+        <li><a href="companies.html" class="is-active">Operating Companies &amp; GEICO <span>&rarr;</span></a></li>
+        <li><a href="governance.html">Governance &amp; Stock Info <span>&rarr;</span></a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge badge-gold">Operating Subsidiaries &middot; Decentralized Model</span>
+        <h1 class="type-h1" style="margin:14px 0 0;">Berkshire Hathaway Operating Companies</h1>
+        <p class="page-hero__desc">Explore Berkshire’s wholly-owned operating businesses spanning insurance, freight rail, regulated energy, industrial manufacturing, and consumer retail.</p>
+      </div>
+    </section>
+
+    <section id="geico" class="section">
+      <div class="container">
+        <div class="quote-block" style="margin-bottom:40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;">
+          <div style="max-width:720px;">
+            <span class="type-label" style="color:var(--color-brand-accent);">Featured Subsidiary &middot; Insurance</span>
+            <h2 class="type-h2" style="margin:8px 0;color:#FFFFFF;">GEICO Auto &amp; Property Insurance</h2>
+            <p style="margin:0;color:#CBD2DC;">For a free car insurance rate quote that could save you substantial money, visit www.geico.com or call <span class="type-mono" style="color:#FFFFFF;">1-888-395-6349</span>, 24 hours a day.</p>
+          </div>
+          <button type="button" class="btn btn-secondary btn-lg" data-open-doc="geico-spotlight">View GEICO Official Info &rarr;</button>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-pills" data-filter-group=".sub-item">
+            <button type="button" class="btn btn-primary btn-sm" data-filter="all">All Sectors</button>
+            <button type="button" class="btn btn-tertiary btn-sm" data-filter="insurance">Insurance</button>
+            <button type="button" class="btn btn-tertiary btn-sm" data-filter="energy">Rail &amp; Energy</button>
+            <button type="button" class="btn btn-tertiary btn-sm" data-filter="manufacturing">Manufacturing</button>
+            <button type="button" class="btn btn-tertiary btn-sm" data-filter="retail">Retail &amp; Consumer</button>
+          </div>
+          <input class="form-control" style="max-width:280px;" type="search" placeholder="Search subsidiary name..." data-filter-search=".sub-item" />
+        </div>
+
+        <div class="grid-3">
+          <article class="card card-interactive sub-item" data-category="insurance">
+            <span class="type-label" style="color:var(--color-brand-secondary);">Insurance</span>
+            <h3 class="type-h3" style="margin:0;color:var(--color-brand-primary);">GEICO</h3>
+            <p style="margin:0;color:var(--color-text-secondary);font-size:0.875rem;">Direct-to-consumer auto, motorcycle, and homeowners coverage serving millions across the United States.</p>
+            <span class="type-mono" style="color:var(--color-brand-primary);font-size:0.75rem;">geico.com &middot; 1-888-395-6349</span>
+          </article>
+
+          <article class="card card-interactive sub-item" data-category="insurance">
+            <span class="type-label" style="color:var(--color-brand-secondary);">Insurance</span>
+            <h3 class="type-h3" style="margin:0;color:var(--color-brand-primary);">General Re</h3>
+            <p style="margin:0;color:var(--color-text-secondary);font-size:0.875rem;">Global property/casualty and life/health reinsurance operations providing disciplined underwriting worldwide.</p>
+            <span class="type-mono" style="color:var(--color-brand-primary);font-size:0.75rem;">genre.com</span>
+          </article>
+
+          <article class="card card-interactive sub-item" data-category="energy">
+            <span class="type-label" style="color:var(--color-brand-secondary);">Freight Rail</span>
+            <h3 class="type-h3" style="margin:0;color:var(--color-brand-primary);">BNSF Railway</h3>
+            <p style="margin:0;color:var(--color-text-secondary);font-size:0.875rem;">32,500 route miles across 28 U.S. states and 3 Canadian provinces moving consumer, industrial, and agricultural goods.</p>
+            <span class="type-mono" style="color:var(--color-brand-primary);font-size:0.75rem;">bnsf.com</span>
+          </article>
+
+          <article class="card card-interactive sub-item" data-category="energy">
+            <span class="type-label" style="color:var(--color-brand-secondary);">Utilities &amp; Energy</span>
+            <h3 class="type-h3" style="margin:0;color:var(--color-brand-primary);">Berkshire Hathaway Energy</h3>
+            <p style="margin:0;color:var(--color-text-secondary);font-size:0.875rem;">Regulated electric and natural gas utilities including MidAmerican Energy, PacifiCorp, and NV Energy.</p>
+            <span class="type-mono" style="color:var(--color-brand-primary);font-size:0.75rem;">brkenergy.com</span>
+          </article>
+
+          <article class="card card-interactive sub-item" data-category="manufacturing">
+            <span class="type-label" style="color:var(--color-brand-secondary);">Manufacturing</span>
+            <h3 class="type-h3" style="margin:0;color:var(--color-brand-primary);">Precision Castparts Corp.</h3>
+            <p style="margin:0;color:var(--color-text-secondary);font-size:0.875rem;">Complex metal components, forgings, and aerospace fasteners for aviation and power generation.</p>
+            <span class="type-mono" style="color:var(--color-brand-primary);font-size:0.75rem;">precast.com</span>
+          </article>
+
+          <article class="card card-interactive sub-item" data-category="manufacturing">
+            <span class="type-label" style="color:var(--color-brand-secondary);">Manufacturing</span>
+            <h3 class="type-h3" style="margin:0;color:var(--color-brand-primary);">The Lubrizol Corporation</h3>
+            <p style="margin:0;color:var(--color-text-secondary);font-size:0.875rem;">Specialty chemicals and advanced materials improving transportation, industrial, and consumer products.</p>
+            <span class="type-mono" style="color:var(--color-brand-primary);font-size:0.75rem;">lubrizol.com</span>
+          </article>
+
+          <article class="card card-interactive sub-item" data-category="retail">
+            <span class="type-label" style="color:var(--color-brand-secondary);">Retail &amp; Consumer</span>
+            <h3 class="type-h3" style="margin:0;color:var(--color-brand-primary);">See’s Candies</h3>
+            <p style="margin:0;color:var(--color-text-secondary);font-size:0.875rem;">Iconic American chocolatier crafting boxed chocolates and confections since 1921.</p>
+            <span class="type-mono" style="color:var(--color-brand-primary);font-size:0.75rem;">sees.com</span>
+          </article>
+
+          <article class="card card-interactive sub-item" data-category="retail">
+            <span class="type-label" style="color:var(--color-brand-secondary);">Retail &amp; Consumer</span>
+            <h3 class="type-h3" style="margin:0;color:var(--color-brand-primary);">Dairy Queen</h3>
+            <p style="margin:0;color:var(--color-text-secondary);font-size:0.875rem;">Global quick-service restaurant and soft-serve franchisor operating thousands of locations.</p>
+            <span class="type-mono" style="color:var(--color-brand-primary);font-size:0.75rem;">dairyqueen.com</span>
+          </article>
+
+          <article class="card card-interactive sub-item" data-category="retail">
+            <span class="type-label" style="color:var(--color-brand-secondary);">Retail &amp; Consumer</span>
+            <h3 class="type-h3" style="margin:0;color:var(--color-brand-primary);">Nebraska Furniture Mart</h3>
+            <p style="margin:0;color:var(--color-text-secondary);font-size:0.875rem;">One of North America’s largest home furnishing stores, founded in Omaha by Rose Blumkin in 1937.</p>
+            <span class="type-mono" style="color:var(--color-brand-primary);font-size:0.75rem;">nfm.com</span>
+          </article>
+        </div>
+        <p data-empty-for=".sub-item" style="display:none;margin-top:20px;color:var(--color-text-secondary);">No subsidiaries match your filter.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="padding-top:0;">
+        <span>Copyright &copy; 1977&ndash;2026 Berkshire Hathaway Inc. &middot; 3555 Farnam Street, Omaha, NE 68131</span>
+        <a href="index.html" style="color:#CBD2DC;">&larr; Return to Overview</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="doc-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="doc-modal-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <div style="display:flex;gap:10px;align-items:center;margin-bottom:8px;">
+            <span class="badge badge-burgundy" data-doc-badge>DOCUMENT</span>
+            <span class="type-mono" style="color:var(--color-text-secondary);" data-doc-date>2026</span>
+          </div>
+          <h2 id="doc-modal-title" class="type-h3" style="margin:0;color:var(--color-brand-primary);" data-doc-title>Title</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" data-doc-body></div>
+      <div style="padding:16px 26px;border-top:1px solid var(--color-border-default);display:flex;justify-content:flex-end;background:var(--color-bg-canvas);">
+        <button type="button" class="btn btn-primary btn-sm" data-close-modal>Close</button>
+      </div>
+    </div>
+  </div>
+  <div id="search-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Search">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div style="flex:1;"><h2 class="type-h3" style="margin:0;">Search Filings, Letters &amp; Subsidiaries</h2></div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <input id="global-search-input" class="form-control" type="search" placeholder="Search..." />
+        <div id="global-search-results" class="snapshot-list"></div>
+      </div>
+    </div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>
